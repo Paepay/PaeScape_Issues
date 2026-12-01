@@ -22,5 +22,6 @@ jobs:
             -X POST 'https://paescape.online/discord-bot/github/webhook' \
             -H 'content-type: application/json' \
             -H 'x-github-event: issues' \
+            -H "x-github-delivery: ${{ github.run_id }}" \
             -H "x-hub-signature-256: sha256=$signature" \
             --data-binary "@$GITHUB_EVENT_PATH"
