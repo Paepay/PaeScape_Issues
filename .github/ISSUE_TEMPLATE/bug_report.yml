@@ -1,7 +1,7 @@
 name: Bug report
 description: Something in the game went wrong. Filed from the in-game Report a Bug button.
 title: "[Bug]: "
-labels: ["bug"]
+labels: ["reported-bug"]
 body:
   - type: textarea
     id: description
