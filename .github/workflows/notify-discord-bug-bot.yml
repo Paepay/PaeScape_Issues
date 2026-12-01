@@ -2,7 +2,7 @@ name: Notify Discord bug bot
 
 on:
   issues:
-    types: [closed]
+    types: [closed, labeled]
 
 permissions:
   contents: read
@@ -11,7 +11,7 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
-      - name: Send signed issue closure
+      - name: Send signed issue event
         env:
           WEBHOOK_SECRET: ${{ secrets.DISCORD_BUG_WEBHOOK_SECRET }}
         run: |
